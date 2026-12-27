@@ -1,0 +1,71 @@
+{
+  "source_rows": 60000,
+  "source_class_counts": {
+    "phishing": 31641,
+    "legitimate": 28359
+  },
+  "blank_urls": 0,
+  "raw_duplicate_rows_beyond_first": 0,
+  "raw_conflicting_label_urls": 0,
+  "invalid_rows": 28,
+  "invalid_by_reason": {
+    "URL contains whitespace or an invalid character.": 14,
+    "URL contains an invalid hostname.": 12,
+    "URL contains an invalid percent escape.": 2
+  },
+  "invalid_by_class": {
+    "phishing": 28
+  },
+  "canonical_conflict_rows": 4,
+  "canonical_conflict_groups": 2,
+  "same_label_canonical_duplicates_removed": 69,
+  "public_train_reference": {
+    "rows": 498255,
+    "class_counts": {
+      "benign": 276729,
+      "phish": 221526
+    },
+    "unique_exact_urls": 498255,
+    "unique_canonical_urls": 493844,
+    "unique_domains": 192171,
+    "unkeyed_rows": 4190,
+    "earliest_date": "2024-07-02",
+    "latest_date": "2025-09-08"
+  },
+  "exact_reference_matches_before_filter": 9957,
+  "canonical_reference_matches_before_filter": 10146,
+  "rows_with_shared_reference_domain_before_filter": 32082,
+  "unique_shared_reference_domains_before_filter": 11975,
+  "overlap_rows_excluded_after_dedup": 10124,
+  "overlap_excluded_by_class": {
+    "phishing": 9962,
+    "legitimate": 162
+  },
+  "eligible_rows": 49775,
+  "eligible_class_counts": {
+    "legitimate": 28195,
+    "phishing": 21580
+  },
+  "eligible_domains": 33156,
+  "dataset_sha256": "83bca273fd7f3a778d3c83f0cba2085998231c258081c37253f9f2f56adf06ac",
+  "reference_csv_sha256": "e1c420962845fd529d5b522091a767c079d2d91878639a2f9f64d85d7a28667f",
+  "model_sha256": "63d7707eb6392fa73f571a76589a50ad1576e17f43c5c3d4f3202d71975f9529",
+  "split_seed": 20261227,
+  "validation": {
+    "rows": 18842,
+    "labels": {
+      "legitimate": 9427,
+      "phishing": 9415
+    },
+    "domains": 11055
+  },
+  "test": {
+    "rows": 30933,
+    "labels": {
+      "legitimate": 18768,
+      "phishing": 12165
+    },
+    "domains": 22101
+  },
+  "cross_split_shared_domains": 0
+}

@@ -1,0 +1,3 @@
+outcome,rows,unique_domains,largest_error_domain_count,median_url_length,median_phishing_score,score_at_least_0_90,score_below_0_10,nonroot_path,shared_public_train_domain
+FN,2714,1403,245,38.0,0.3641434169115167,0,173,1870,1216
+FP,1308,1214,2,18.0,0.8228553685629654,328,0,0,92

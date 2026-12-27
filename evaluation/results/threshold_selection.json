@@ -1,0 +1,6 @@
+{
+  "selected_phishing_score_threshold": 0.7,
+  "selection_rule": "Maximize validation phishing F1, then minimize FPR, then prefer higher threshold",
+  "classification_rule": "phishing_score >= threshold",
+  "test_baseline": 0.5
+}

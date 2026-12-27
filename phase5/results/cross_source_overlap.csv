@@ -1,0 +1,16 @@
+source_a,source_b,shared_canonical_urls,shared_with_disagreeing_labels,shared_domains
+phreshphish,zenodo,10124,2,11974
+phreshphish,hannousse,23,0,991
+phreshphish,publisher_references,0,0,6
+phreshphish,ramadhan_adijono,401,2,2010
+phreshphish,melef_commoncrawl_openphish,0,0,94
+zenodo,hannousse,25,0,669
+zenodo,publisher_references,0,0,5
+zenodo,ramadhan_adijono,542,0,1615
+zenodo,melef_commoncrawl_openphish,0,0,67
+hannousse,publisher_references,0,0,3
+hannousse,ramadhan_adijono,8,0,266
+hannousse,melef_commoncrawl_openphish,0,0,3
+publisher_references,ramadhan_adijono,0,0,7
+publisher_references,melef_commoncrawl_openphish,0,0,0
+ramadhan_adijono,melef_commoncrawl_openphish,0,0,27

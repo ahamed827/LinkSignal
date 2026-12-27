@@ -1,0 +1,12 @@
+{
+  "candidate": "weighted_lexical_lightgbm",
+  "threshold": 0.8510928626290349,
+  "threshold_rule": "Maximize validation phishing recall at FPR < 5%.",
+  "candidate_rule": "Within two recall points of the best feasible candidate, prefer minimum benign protocol score shift.",
+  "artifact_sha256": "711b92a41aaabd19112ebc72789fc41b49f42b562e4e2c1da0fcc1a53e04cdc2",
+  "splits_sha256": "5b8067977fcfae44e2d6421470a3d21a8ddc845d1a0c81fa3303e0248a06ceec",
+  "baseline_validation_matched_cutoffs": {
+    "v2_default": 0.9964100798037699,
+    "v3_locked": 0.988287852018325
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "candidate": "hybrid_char_lexical",
+  "v3_threshold": 0.349501712995274,
+  "v2_default_threshold": 0.5,
+  "v2_matched_policy_threshold": 0.3987332035892521,
+  "validation_fpr_cap_exclusive": 0.05,
+  "policy": "Maximize phishing recall under FPR < 5%, then precision, lower FPR and PR-AUC",
+  "artifact_sha256": "d46b8b9ce80abf4b78cb8f9aecba32f603e1994c60976908a50d36f6fd1e7ef4"
+}

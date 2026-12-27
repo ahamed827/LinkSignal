@@ -1,0 +1,4 @@
+dataset,same_host_and_path_same_features_different_query_or_fragment_groups,rows_in_these_groups,query_variation_groups,fragment_variation_groups,groups_with_both_labels
+hannousse_external,113,370,113,0,1
+ramadhan_adijono,98,232,98,0,0
+melef_commoncrawl_openphish,0,0,0,0,0

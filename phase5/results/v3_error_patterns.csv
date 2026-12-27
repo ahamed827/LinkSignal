@@ -1,0 +1,13 @@
+dataset,outcome,n,domains,median_score,median_url_length,has_query,has_fragment,has_routed_fragment,has_deep_path,score_at_least_0_90,score_below_0_10
+hannousse_external,FN,637,365,0.12703451524161988,57.0,182,3,0,579,0,258
+hannousse_external,FP,2320,1774,0.6893214552131044,37.0,106,19,0,1252,487,0
+hannousse_external,TN,3359,2394,0.05785577838163535,44.0,85,5,0,2239,0,2118
+hannousse_external,TP,5029,2884,0.9699702576634035,54.0,1153,17,1,3979,3508,0
+ramadhan_adijono,FN,1344,1245,0.1740514610456182,36.0,113,0,0,826,0,349
+ramadhan_adijono,FP,2285,1096,0.5442921027081649,31.0,203,0,0,1478,172,0
+ramadhan_adijono,TN,7343,2083,0.06392638897266262,40.0,270,0,0,6148,0,4599
+ramadhan_adijono,TP,11972,11036,0.9685286881282378,34.0,697,0,0,4776,8351,0
+melef_commoncrawl_openphish,FN,24,18,0.13808290684197125,51.0,9,0,0,19,0,8
+melef_commoncrawl_openphish,FP,66,66,0.8108660343577869,53.0,33,0,0,66,20,0
+melef_commoncrawl_openphish,TN,467,467,0.02738763011828671,61.0,47,0,0,467,0,376
+melef_commoncrawl_openphish,TP,258,212,0.994559154237781,46.0,21,3,1,91,204,0

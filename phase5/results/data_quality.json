@@ -1,0 +1,240 @@
+{
+  "raw_phreshphish": {
+    "rows": 493967,
+    "labels": {
+      "0": 272522,
+      "1": 221445
+    },
+    "csv_sha256": "e1c420962845fd529d5b522091a767c079d2d91878639a2f9f64d85d7a28667f",
+    "literal_duplicates": 0,
+    "invalid_by_class": {
+      "legitimate": 4207,
+      "phishing": 81
+    },
+    "invalid_reasons": {
+      "URL must include an http:// or https:// scheme.": 4189,
+      "URL contains an invalid hostname.": 60,
+      "URL contains whitespace or an invalid character.": 35,
+      "URL contains an invalid percent escape.": 3,
+      "URL is malformed.": 1
+    },
+    "domains": 192141,
+    "domains_with_both_labels": 310
+  },
+  "raw_zenodo": {
+    "rows": 59972,
+    "labels": {
+      "0": 28359,
+      "1": 31613
+    },
+    "csv_sha256": "83bca273fd7f3a778d3c83f0cba2085998231c258081c37253f9f2f56adf06ac",
+    "literal_duplicates": 0,
+    "invalid_by_class": {
+      "legitimate": 0,
+      "phishing": 28
+    },
+    "invalid_reasons": {
+      "URL contains whitespace or an invalid character.": 14,
+      "URL contains an invalid hostname.": 12,
+      "URL contains an invalid percent escape.": 2
+    },
+    "domains": 36393,
+    "domains_with_both_labels": 168
+  },
+  "raw_hannousse": {
+    "rows": 11405,
+    "labels": {
+      "0": 5710,
+      "1": 5695
+    },
+    "csv_sha256": "21093e2902e5441c86a6daf95e86e7c332046e477fdf109a579d7bd81e586d6c",
+    "literal_duplicates": 1,
+    "invalid_by_class": {
+      "legitimate": 5,
+      "phishing": 20
+    },
+    "invalid_reasons": {
+      "URL contains whitespace or an invalid character.": 18,
+      "URL contains an invalid hostname.": 5,
+      "URL contains an invalid percent escape.": 2
+    },
+    "domains": 7254,
+    "domains_with_both_labels": 17
+  },
+  "raw_publisher_references": {
+    "rows": 1318,
+    "labels": {
+      "0": 1318
+    },
+    "csv_sha256": "a698fd791d1179dc543d3fb6fd5f811203b037fd45430d5fd132f51f9bb38c08",
+    "literal_duplicates": 0,
+    "invalid_by_class": {
+      "legitimate": 1,
+      "phishing": 0
+    },
+    "invalid_reasons": {
+      "URL contains whitespace or an invalid character.": 1
+    },
+    "domains": 7,
+    "domains_with_both_labels": 0
+  },
+  "v3_train": {
+    "rows": 150000,
+    "labels": {
+      "0": 78661,
+      "1": 71339
+    },
+    "domains": 83297,
+    "domains_with_both_labels": 164
+  },
+  "v3_validation": {
+    "rows": 45000,
+    "labels": {
+      "0": 25962,
+      "1": 19038
+    },
+    "domains": 24736,
+    "domains_with_both_labels": 50
+  },
+  "v3_test": {
+    "rows": 11345,
+    "labels": {
+      "0": 5679,
+      "1": 5666
+    },
+    "domains": 7224,
+    "domains_with_both_labels": 17
+  },
+  "phase3_zenodo_test": {
+    "rows": 30933,
+    "labels": {
+      "0": 18768,
+      "1": 12165
+    },
+    "domains": 22101,
+    "domains_with_both_labels": 81
+  },
+  "phase3_zenodo_validation": {
+    "rows": 18842,
+    "labels": {
+      "0": 9427,
+      "1": 9415
+    },
+    "domains": 11055,
+    "domains_with_both_labels": 48
+  },
+  "temporal_protocol": {
+    "early_pool": 16798,
+    "late_pool_before_domain_purge": 50276,
+    "late_pool_after_domain_purge": 46113,
+    "early_window": [
+      "2025-01-01",
+      "2025-04-30"
+    ],
+    "late_window": [
+      "2025-05-01",
+      "2025-09-30"
+    ],
+    "uniform_cap_per_window": 12000,
+    "excluded_v3_fit_and_validation_domains": 108033
+  },
+  "temporal_early": {
+    "rows": 12000,
+    "labels": {
+      "1": 12000
+    },
+    "domains": 6845,
+    "domains_with_both_labels": 0
+  },
+  "temporal_late_novel": {
+    "rows": 12000,
+    "labels": {
+      "0": 9382,
+      "1": 2618
+    },
+    "domains": 7568,
+    "domains_with_both_labels": 4
+  },
+  "ramadhan_adijono": {
+    "raw_rows": 29168,
+    "raw_labels": {
+      "0": 14584,
+      "1": 14584
+    },
+    "exact_duplicate_rows_beyond_first": 0,
+    "invalid_labels": {
+      "0": 6,
+      "1": 20
+    },
+    "canonical_conflicting_rows_excluded": 0,
+    "canonical_same_label_duplicates_excluded": 0,
+    "scoreable_deduplicated_rows": 29142,
+    "canonical_reference_overlap_by_class": {
+      "0": 567,
+      "1": 366
+    },
+    "v3_fit_domain_overlap_by_class": {
+      "0": 4732,
+      "1": 1097
+    },
+    "known_public_domain_overlap_by_class": {
+      "0": 7522,
+      "1": 1658
+    },
+    "publisher_provenance_flags_by_label": {
+      "0": {
+        "confirmed_2src": {
+          "1": 14578
+        },
+        "in_phishtank": {
+          "0": 14578
+        }
+      },
+      "1": {
+        "confirmed_2src": {
+          "0": 7415,
+          "1": 7149
+        },
+        "in_phishtank": {
+          "0": 14373,
+          "1": 191
+        }
+      }
+    },
+    "rows": 29142,
+    "labels": {
+      "0": 14578,
+      "1": 14564
+    },
+    "domains": 16429,
+    "domains_with_both_labels": 15
+  },
+  "melef_commoncrawl_openphish": {
+    "raw_rows": 900,
+    "raw_labels": {
+      "0": 600,
+      "1": 300
+    },
+    "exact_duplicate_rows_beyond_first": 0,
+    "invalid_labels": {},
+    "canonical_conflicting_rows_excluded": 0,
+    "canonical_same_label_duplicates_excluded": 0,
+    "scoreable_deduplicated_rows": 900,
+    "canonical_reference_overlap_by_class": {},
+    "v3_fit_domain_overlap_by_class": {
+      "0": 67,
+      "1": 18
+    },
+    "known_public_domain_overlap_by_class": {
+      "0": 111,
+      "1": 28
+    },
+    "rows": 900,
+    "labels": {
+      "0": 600,
+      "1": 300
+    },
+    "domains": 840,
+    "domains_with_both_labels": 0
+  }
+}

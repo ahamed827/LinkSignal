@@ -1,0 +1,85 @@
+{
+  "phreshphish": {
+    "rows": 498255,
+    "labels": {
+      "legitimate": 276729,
+      "phishing": 221526
+    },
+    "csv_sha256": "e1c420962845fd529d5b522091a767c079d2d91878639a2f9f64d85d7a28667f",
+    "literal_duplicates": 0,
+    "invalid_by_class": {
+      "legitimate": 4207,
+      "phishing": 81
+    },
+    "invalid_reasons": {
+      "URL must include an http:// or https:// scheme.": 4189,
+      "URL contains an invalid hostname.": 60,
+      "URL contains whitespace or an invalid character.": 35,
+      "URL contains an invalid percent escape.": 3,
+      "URL is malformed.": 1
+    }
+  },
+  "zenodo": {
+    "rows": 60000,
+    "labels": {
+      "legitimate": 28359,
+      "phishing": 31641
+    },
+    "csv_sha256": "83bca273fd7f3a778d3c83f0cba2085998231c258081c37253f9f2f56adf06ac",
+    "literal_duplicates": 0,
+    "invalid_by_class": {
+      "legitimate": 0,
+      "phishing": 28
+    },
+    "invalid_reasons": {
+      "URL contains whitespace or an invalid character.": 14,
+      "URL contains an invalid hostname.": 12,
+      "URL contains an invalid percent escape.": 2
+    }
+  },
+  "hannousse": {
+    "rows": 11430,
+    "labels": {
+      "legitimate": 5715,
+      "phishing": 5715
+    },
+    "csv_sha256": "21093e2902e5441c86a6daf95e86e7c332046e477fdf109a579d7bd81e586d6c",
+    "literal_duplicates": 1,
+    "invalid_by_class": {
+      "legitimate": 5,
+      "phishing": 20
+    },
+    "invalid_reasons": {
+      "URL contains whitespace or an invalid character.": 18,
+      "URL contains an invalid hostname.": 5,
+      "URL contains an invalid percent escape.": 2
+    }
+  },
+  "ramadhan_adijono": {
+    "raw_rows": 29168,
+    "raw_labels": {
+      "0": 14584,
+      "1": 14584
+    },
+    "exact_duplicate_rows_beyond_first": 0,
+    "invalid_labels": {
+      "0": 6,
+      "1": 20
+    },
+    "canonical_conflicting_rows_excluded": 0,
+    "canonical_same_label_duplicates_excluded": 0,
+    "scoreable_deduplicated_rows": 29142
+  },
+  "melef_commoncrawl_openphish": {
+    "raw_rows": 900,
+    "raw_labels": {
+      "0": 600,
+      "1": 300
+    },
+    "exact_duplicate_rows_beyond_first": 0,
+    "invalid_labels": {},
+    "canonical_conflicting_rows_excluded": 0,
+    "canonical_same_label_duplicates_excluded": 0,
+    "scoreable_deduplicated_rows": 900
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "window": {
+    "crawl": "CC-MAIN-2026-47",
+    "start": "20261112",
+    "end": "20261119",
+    "feed_dates": [
+      "2026-11-13",
+      "2026-11-15",
+      "2026-11-17",
+      "2026-11-19"
+    ]
+  },
+  "tranco_list": "8P8NV",
+  "tranco_csv_sha256": "ad1d032df1b12dba922525a801308a9b0063cd86617bef521dae0e0ad3a60dc9",
+  "crawl": {
+    "seeds": 720,
+    "blocks": 720,
+    "unavailable_blocks": 132,
+    "captures": 302
+  },
+  "feed_snapshots": [
+    {
+      "date": "2026-11-13T12:00:07Z",
+      "commit": "56211c3cc14f4e31eb12aeb0260bca13f9e30c5b",
+      "rows": 300,
+      "sha256": "ff4648276c46e8a63ed92f82690fe053d65981b4a91b7a1219b54eb805634b0e"
+    },
+    {
+      "date": "2026-11-15T12:00:07Z",
+      "commit": "4c366f141697e059a3884d0aba2bb579fd08dcff",
+      "rows": 300,
+      "sha256": "4a07cb463254c5bea449186d0653ad83ff481dcf83dd3e9c31ad9f30307971a2"
+    },
+    {
+      "date": "2026-11-17T12:00:06Z",
+      "commit": "c1e7c1986145939471212f8097f8bd78243cf525",
+      "rows": 300,
+      "sha256": "362f8d1c2b39f186e9c6b7e70aaa0b7668cf6b9c45e11285a4676abfeb84928b"
+    },
+    {
+      "date": "2026-11-19T12:00:07Z",
+      "commit": "c739b8a618c776d42e0a1dd2af8e9f7a3666040a",
+      "rows": 300,
+      "sha256": "fe522f02c81300b9fe806591b2888a9a3cf41c00f53850b85ae08cf24c40ee8e"
+    }
+  ],
+  "snapshot_sha256": "8904b6a42a13950fb107179b1cf3443455d200ca1cb576404186d230ce3602aa"
+}
